@@ -6,18 +6,28 @@
         <prop oor:name="Title" oor:type="xs:string">
           <value xml:lang="en-US">Ravi Mini Toolbar</value>
           <value xml:lang="pt-BR">Ravi Mini Toolbar</value>
+          <value xml:lang="es">Ravi Mini Toolbar</value>
         </prop>
         <node oor:name="Submenu">
           <node oor:name="m1" oor:op="replace">
             <prop oor:name="Title" oor:type="xs:string">
               <value xml:lang="en-US">Ravi Mini Toolbar</value>
               <value xml:lang="pt-BR">Ravi Mini Toolbar</value>
+              <value xml:lang="es">Ravi Mini Toolbar</value>
             </prop>
             <node oor:name="Submenu">
               <node oor:name="s1" oor:op="replace">
                 <prop oor:name="Title" oor:type="xs:string">
                   <value xml:lang="en-US">Activated</value>
                   <value xml:lang="pt-BR">Ativada</value>
+                  <value xml:lang="es">Activada</value>
+                  <value xml:lang="de">Aktiviert</value>
+                  <value xml:lang="fr">Activée</value>
+                  <value xml:lang="it">Attivata</value>
+                  <value xml:lang="pl">Włączona</value>
+                  <value xml:lang="nl">Geactiveerd</value>
+                  <value xml:lang="ru">Включена</value>
+                  <value xml:lang="ja">有効</value>
                 </prop>
                 <prop oor:name="URL" oor:type="xs:string">
                   <value>org.ravic.minitoolbar.extension:Enable</value>
@@ -28,6 +38,14 @@
                 <prop oor:name="Title" oor:type="xs:string">
                   <value xml:lang="en-US">Deactivated</value>
                   <value xml:lang="pt-BR">Desativada</value>
+                  <value xml:lang="es">Desactivada</value>
+                  <value xml:lang="de">Deaktiviert</value>
+                  <value xml:lang="fr">Désactivée</value>
+                  <value xml:lang="it">Disattivata</value>
+                  <value xml:lang="pl">Wyłączona</value>
+                  <value xml:lang="nl">Uitgeschakeld</value>
+                  <value xml:lang="ru">Отключена</value>
+                  <value xml:lang="ja">無効</value>
                 </prop>
                 <prop oor:name="URL" oor:type="xs:string">
                   <value>org.ravic.minitoolbar.extension:Disable</value>
@@ -40,12 +58,28 @@
             <prop oor:name="Title" oor:type="xs:string">
               <value xml:lang="en-US">Icon Size</value>
               <value xml:lang="pt-BR">Tamanho dos Ícones</value>
+              <value xml:lang="es">Tamaño de los iconos</value>
+              <value xml:lang="de">Symbolgröße</value>
+              <value xml:lang="fr">Taille des icônes</value>
+              <value xml:lang="it">Dimensione icone</value>
+              <value xml:lang="pl">Rozmiar ikon</value>
+              <value xml:lang="nl">Pictogramgrootte</value>
+              <value xml:lang="ru">Размер значков</value>
+              <value xml:lang="ja">アイコンサイズ</value>
             </prop>
             <node oor:name="Submenu">
               <node oor:name="s3" oor:op="replace">
                 <prop oor:name="Title" oor:type="xs:string">
                   <value xml:lang="en-US">Large Icons</value>
                   <value xml:lang="pt-BR">Ícones Grandes</value>
+                  <value xml:lang="es">Iconos grandes</value>
+                  <value xml:lang="de">Große Symbole</value>
+                  <value xml:lang="fr">Grandes icônes</value>
+                  <value xml:lang="it">Icone grandi</value>
+                  <value xml:lang="pl">Duże ikony</value>
+                  <value xml:lang="nl">Grote pictogrammen</value>
+                  <value xml:lang="ru">Крупные значки</value>
+                  <value xml:lang="ja">大きいアイコン</value>
                 </prop>
                 <prop oor:name="URL" oor:type="xs:string">
                   <value>org.ravic.minitoolbar.extension:LargeIcons</value>
@@ -56,9 +90,224 @@
                 <prop oor:name="Title" oor:type="xs:string">
                   <value xml:lang="en-US">Standard Icons</value>
                   <value xml:lang="pt-BR">Ícones Pequenos</value>
+                  <value xml:lang="es">Iconos estándar</value>
+                  <value xml:lang="de">Standardsymbole</value>
+                  <value xml:lang="fr">Icônes standard</value>
+                  <value xml:lang="it">Icone standard</value>
+                  <value xml:lang="pl">Standardowe ikony</value>
+                  <value xml:lang="nl">Standaardpictogrammen</value>
+                  <value xml:lang="ru">Стандартные значки</value>
+                  <value xml:lang="ja">標準アイコン</value>
                 </prop>
                 <prop oor:name="URL" oor:type="xs:string">
                   <value>org.ravic.minitoolbar.extension:SmallIcons</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+            </node>
+          </node>
+          <node oor:name="m3" oor:op="replace">
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en-US">Toolbar Language</value>
+              <value xml:lang="pt-BR">Idioma da Barra</value>
+              <value xml:lang="es">Idioma de la barra</value>
+              <value xml:lang="de">Sprache der Symbolleiste</value>
+              <value xml:lang="fr">Langue de la barre d’outils</value>
+              <value xml:lang="it">Lingua della barra degli strumenti</value>
+              <value xml:lang="pl">Język paska narzędzi</value>
+              <value xml:lang="nl">Taal van de werkbalk</value>
+              <value xml:lang="ru">Язык панели инструментов</value>
+              <value xml:lang="ja">ツールバーの言語</value>
+            </prop>
+            <node oor:name="Submenu">
+              <node oor:name="s5" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string">
+                  <value xml:lang="en-US">Automatic (LibreOffice)</value>
+                  <value xml:lang="pt-BR">Automático (LibreOffice)</value>
+                  <value xml:lang="es">Automático (LibreOffice)</value>
+                  <value xml:lang="de">Automatisch (LibreOffice)</value>
+                  <value xml:lang="fr">Automatique (LibreOffice)</value>
+                  <value xml:lang="it">Automatico (LibreOffice)</value>
+                  <value xml:lang="pl">Automatycznie (LibreOffice)</value>
+                  <value xml:lang="nl">Automatisch (LibreOffice)</value>
+                  <value xml:lang="ru">Автоматически (LibreOffice)</value>
+                  <value xml:lang="ja">自動 (LibreOffice)</value>
+                </prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguageAuto</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s6" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string">
+                  <value xml:lang="en-US">English</value>
+                  <value xml:lang="pt-BR">Inglês</value>
+                  <value xml:lang="es">Inglés</value>
+                  <value xml:lang="de">Englisch</value>
+                  <value xml:lang="fr">Anglais</value>
+                  <value xml:lang="it">Inglese</value>
+                  <value xml:lang="pl">Angielski</value>
+                  <value xml:lang="nl">Engels</value>
+                  <value xml:lang="ru">Английский</value>
+                  <value xml:lang="ja">英語</value>
+                </prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguageEnglish</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s7" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string">
+                  <value xml:lang="en-US">Portuguese</value>
+                  <value xml:lang="pt-BR">Português</value>
+                  <value xml:lang="es">Portugués</value>
+                  <value xml:lang="de">Portugiesisch</value>
+                  <value xml:lang="fr">Portugais</value>
+                  <value xml:lang="it">Portoghese</value>
+                  <value xml:lang="pl">Portugalski</value>
+                  <value xml:lang="nl">Portugees</value>
+                  <value xml:lang="ru">Португальский</value>
+                  <value xml:lang="ja">ポルトガル語</value>
+                </prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguagePortuguese</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s8" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string">
+                  <value xml:lang="en-US">Spanish</value>
+                  <value xml:lang="pt-BR">Espanhol</value>
+                  <value xml:lang="es">Español</value>
+                  <value xml:lang="de">Spanisch</value>
+                  <value xml:lang="fr">Espagnol</value>
+                  <value xml:lang="it">Spagnolo</value>
+                  <value xml:lang="pl">Hiszpański</value>
+                  <value xml:lang="nl">Spaans</value>
+                  <value xml:lang="ru">Испанский</value>
+                  <value xml:lang="ja">スペイン語</value>
+                </prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguageSpanish</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s12" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string"><value>Deutsch</value></prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguageGerman</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s13" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string"><value>Français</value></prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguageFrench</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s14" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string"><value>Italiano</value></prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguageItalian</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s15" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string"><value>Polski</value></prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguagePolish</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s16" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string"><value>Nederlands</value></prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguageDutch</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s17" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string"><value>Русский</value></prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguageRussian</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s18" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string"><value>日本語</value></prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:LanguageJapanese</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+            </node>
+          </node>
+          <node oor:name="m4" oor:op="replace">
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en-US">Theme</value>
+              <value xml:lang="pt-BR">Tema</value>
+              <value xml:lang="es">Tema</value>
+              <value xml:lang="de">Thema</value>
+              <value xml:lang="fr">Thème</value>
+              <value xml:lang="it">Tema</value>
+              <value xml:lang="pl">Motyw</value>
+              <value xml:lang="nl">Thema</value>
+              <value xml:lang="ru">Тема</value>
+              <value xml:lang="ja">テーマ</value>
+            </prop>
+            <node oor:name="Submenu">
+              <node oor:name="s9" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string">
+                  <value xml:lang="en-US">Automatic (LibreOffice)</value>
+                  <value xml:lang="pt-BR">Automático (LibreOffice)</value>
+                  <value xml:lang="es">Automático (LibreOffice)</value>
+                  <value xml:lang="de">Automatisch (LibreOffice)</value>
+                  <value xml:lang="fr">Automatique (LibreOffice)</value>
+                  <value xml:lang="it">Automatico (LibreOffice)</value>
+                  <value xml:lang="pl">Automatycznie (LibreOffice)</value>
+                  <value xml:lang="nl">Automatisch (LibreOffice)</value>
+                  <value xml:lang="ru">Автоматически (LibreOffice)</value>
+                  <value xml:lang="ja">自動 (LibreOffice)</value>
+                </prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:ThemeAuto</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s10" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string">
+                  <value xml:lang="en-US">Light</value>
+                  <value xml:lang="pt-BR">Claro</value>
+                  <value xml:lang="es">Claro</value>
+                  <value xml:lang="de">Hell</value>
+                  <value xml:lang="fr">Clair</value>
+                  <value xml:lang="it">Chiaro</value>
+                  <value xml:lang="pl">Jasny</value>
+                  <value xml:lang="nl">Licht</value>
+                  <value xml:lang="ru">Светлая</value>
+                  <value xml:lang="ja">ライト</value>
+                </prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:ThemeLight</value>
+                </prop>
+                <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
+              </node>
+              <node oor:name="s11" oor:op="replace">
+                <prop oor:name="Title" oor:type="xs:string">
+                  <value xml:lang="en-US">Dark</value>
+                  <value xml:lang="pt-BR">Escuro</value>
+                  <value xml:lang="es">Oscuro</value>
+                  <value xml:lang="de">Dunkel</value>
+                  <value xml:lang="fr">Sombre</value>
+                  <value xml:lang="it">Scuro</value>
+                  <value xml:lang="pl">Ciemny</value>
+                  <value xml:lang="nl">Donker</value>
+                  <value xml:lang="ru">Тёмная</value>
+                  <value xml:lang="ja">ダーク</value>
+                </prop>
+                <prop oor:name="URL" oor:type="xs:string">
+                  <value>org.ravic.minitoolbar.extension:ThemeDark</value>
                 </prop>
                 <prop oor:name="Target" oor:type="xs:string"><value>_self</value></prop>
               </node>
