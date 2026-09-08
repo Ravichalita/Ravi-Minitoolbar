@@ -455,10 +455,12 @@ body.lang-en .lang-toggle-btn .pt-active {
     background: #1c1e22; /* Neutral gray tone matching logo */
     border: 1px solid #3f4448; /* Neutral gray tone border */
     box-shadow: 0 10px 30px rgba(68, 166, 34, 0.25); /* LibreOffice Green shadow */
-    border-radius: 0; /* REAL flat sharp corners */
+    border-radius: 10px;
     padding: 5px 7px;
     z-index: 10;
     width: max-content;
+    max-width: calc(100% - 24px);
+    overflow-x: auto;
     box-sizing: border-box;
     transition: var(--transition-smooth);
 }
@@ -468,6 +470,10 @@ body.lang-en .lang-toggle-btn .pt-active {
     align-items: center;
     gap: 2px; /* REAL gap spacing */
     font-size: 0.75rem;
+}
+
+.tb-row > * {
+    flex-shrink: 0;
 }
 
 .tb-select-mock, .tb-size-mock {
@@ -485,7 +491,7 @@ body.lang-en .lang-toggle-btn .pt-active {
 }
 
 .tb-select-mock {
-    width: 80px;
+    width: 96px;
 }
 
 .tb-size-mock {
@@ -868,7 +874,7 @@ body.lang-en .lang-toggle-btn .pt-active {
 
 .features-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
     gap: 30px;
     margin-top: 40px;
 }
@@ -900,7 +906,7 @@ body.lang-en .lang-toggle-btn .pt-active {
 }
 
 .feature-card-text {
-    font-size: 0.95rem;
+    font-size: 1rem;
     color: var(--text-secondary);
     line-height: 1.6;
 }
@@ -908,6 +914,42 @@ body.lang-en .lang-toggle-btn .pt-active {
 /* ==========================================================================
    How To Use Section
    ========================================================================== */
+.updates-section {
+    padding: 80px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.release-label {
+    color: #8cdb70;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.release-list {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin-top: 20px;
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+.release-list li + li {
+    margin-top: 12px;
+}
+
+.release-note {
+    margin-top: 28px;
+    padding: 24px;
+    border-left: 3px solid var(--accent-primary);
+    background: var(--bg-card);
+    color: var(--text-secondary);
+}
+
+section[id] {
+    scroll-margin-top: 100px;
+}
+
 .how-to-use-section {
     padding: 100px 0;
     background: hsla(222, 28%, 5%, 0.3);
@@ -915,7 +957,7 @@ body.lang-en .lang-toggle-btn .pt-active {
 
 .steps-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 40px;
     margin-top: 40px;
 }
@@ -1083,7 +1125,7 @@ body.lang-en .lang-toggle-btn .pt-active {
 
 @media (max-width: 768px) {
     html {
-        font-size: 14px;
+        font-size: 16px;
     }
     
     .hero-title {
@@ -1126,7 +1168,7 @@ body.lang-en .lang-toggle-btn .pt-active {
     }
 
     .mini-toolbar-mockup {
-        transform: translateX(-50%) scale(0.85);
+        transform: translateX(-50%);
         bottom: 20px;
     }
 }
@@ -1146,7 +1188,7 @@ body.lang-en .lang-toggle-btn .pt-active {
     }
 
     .mini-toolbar-mockup {
-        transform: translateX(-50%) scale(0.68);
+        transform: translateX(-50%);
         bottom: 12px;
     }
 }

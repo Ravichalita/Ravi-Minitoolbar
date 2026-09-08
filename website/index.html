@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ravi Mini Toolbar — A smart, floating, and premium formatting toolbar for LibreOffice. Elevate your productivity.">
+    <meta name="description" content="Ravi Mini Toolbar 2.5.0 para LibreOffice Writer: formatação junto à seleção, Mais ações, atalhos configuráveis e fontes com busca e prévia.">
     <meta name="keywords" content="LibreOffice, Extension, Mini Toolbar, Formatting, Productivity, Word, Docs">
     <meta name="author" content="ravichalita">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Ravi Mini Toolbar — LibreOffice Extension">
-    <meta property="og:description" content="Add a contextual, elegant formatting toolbar identical to MS Word and Google Docs to LibreOffice.">
+    <meta property="og:title" content="Ravi Mini Toolbar 2.5.0 — LibreOffice Writer">
+    <meta property="og:description" content="Formate junto à seleção com Mais ações, atalhos configuráveis e fontes com busca e prévia no LibreOffice Writer.">
     <meta property="og:image" content="https://ravi-minitoolbar.vercel.app/logo.png">
 
     <!-- Title -->
-    <title id="page-title">Ravi Mini Toolbar — Extensão para LibreOffice</title>
+    <title id="page-title">Ravi Mini Toolbar 2.5.0 — Extensão para LibreOffice Writer</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +22,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2.5.0">
 </head>
 <body class="lang-pt">
     <!-- Navbar -->
@@ -34,6 +34,12 @@
             </a>
             
             <ul class="nav-links">
+                <li>
+                    <a href="#updates">
+                        <span class="lang-el" lang="pt">Novidades</span>
+                        <span class="lang-el" lang="en">What's new</span>
+                    </a>
+                </li>
                 <li>
                     <a href="#features">
                         <span class="lang-el" lang="pt">Recursos</span>
@@ -60,7 +66,7 @@
                     <span class="lang-indicator pt-active">PT</span>
                     <span class="lang-indicator en-active">EN</span>
                 </button>
-                <a href="https://github.com/Ravichalita/Ravi-Minitoolbar/releases" class="btn btn-primary nav-download" target="_blank">
+                <a href="MiniToolbar.oxt" download="MiniToolbar.oxt" class="btn btn-primary nav-download">
                     <span class="lang-el" lang="pt">Baixar Extensão</span>
                     <span class="lang-el" lang="en">Download Now</span>
                 </a>
@@ -73,19 +79,19 @@
         <div class="hero-grid">
             <div class="hero-content">
                 <div class="badge">
-                    <span class="lang-el" lang="pt">Versão v2.0.7</span>
-                    <span class="lang-el" lang="en">Version v2.0.7</span>
+                    <span class="lang-el" lang="pt">Versão 2.5.0</span>
+                    <span class="lang-el" lang="en">Version 2.5.0</span>
                 </div>
                 <h1 class="hero-title">
                     <span class="lang-el" lang="pt">Produtividade flutuante no seu <span class="text-gradient">LibreOffice</span></span>
                     <span class="lang-el" lang="en">Floating productivity for your <span class="text-gradient">LibreOffice</span></span>
                 </h1>
                 <p class="hero-subtitle">
-                    <span class="lang-el" lang="pt">O Ravi Mini Toolbar adiciona uma barra de formatação contextual e elegante idêntica às do Word e Google Docs. Aumente drasticamente sua velocidade de escrita e formatação sem tirar a atenção do texto.</span>
-                    <span class="lang-el" lang="en">Ravi Mini Toolbar adds a contextual, elegant formatting toolbar identical to MS Word or Google Docs. Supercharge your writing flow and edit directly where your cursor is.</span>
+                    <span class="lang-el" lang="pt">Formate seu texto junto à seleção no LibreOffice Writer. Agora com Mais ações, atalhos configuráveis e um seletor de fontes com busca e prévia para encontrar a aparência certa.</span>
+                    <span class="lang-el" lang="en">Format text right beside your selection in LibreOffice Writer. Now with More actions, configurable shortcuts, and a searchable font picker with previews to help you find the right look.</span>
                 </p>
                 <div class="hero-cta-group">
-                    <a href="https://github.com/Ravichalita/Ravi-Minitoolbar/releases" class="btn btn-primary btn-large" target="_blank">
+                    <a href="MiniToolbar.oxt" download="MiniToolbar.oxt" class="btn btn-primary btn-large">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M12 15L12 3M12 15L8 11M12 15L16 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                             <path d="M2 17C2 18.886 2 19.828 2.58579 20.4142C3.17157 21 4.11438 21 6 21H18C19.8856 21 20.8284 21 21.4142 20.4142C22 19.828 22 18.886 22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
@@ -111,8 +117,8 @@
                     </div>
                     <div class="card-body-preview">
                         <p class="preview-text">
-                            <span class="lang-el" lang="pt">Economize tempo e cliques durante o trabalho. O Ravi Mini Toolbar aparece <span class="highlight-placeholder">automaticamente logo abaixo</span> do texto selecionado.</span>
-                            <span class="lang-el" lang="en">Save precious time and clicks. The Ravi Mini Toolbar pops up <span class="highlight-placeholder">automatically right below</span> the highlighted text.</span>
+                            <span class="lang-el" lang="pt">Selecione um trecho e tenha a formatação <span class="highlight-placeholder">sempre por perto</span>. Abra a barra automaticamente ou com o atalho que você configurar.</span>
+                            <span class="lang-el" lang="en">Select a passage and keep formatting <span class="highlight-placeholder">close at hand</span>. Open the toolbar automatically or with a shortcut you configure.</span>
                         </p>
                         
                         <!-- Floating Toolbar Emulation (Static Look for Hero) -->
@@ -131,6 +137,7 @@
                                 <span class="tb-btn-mock">x₂</span>
                                 <span class="tb-divider"></span>
                                 <span class="tb-btn-mock">|≡</span>
+                                <span class="tb-btn-mock" title="Marcadores / Bullets">☷</span>
                                 <span class="tb-btn-mock color-icon-mock" style="position: relative;">
                                     <span class="color-letter">A̲</span>
                                     <span class="color-indicator" style="background-color: #ff4757; width: 10px; height: 2px; position: absolute; bottom: 2px; left: 50%; transform: translateX(-50%);"></span>
@@ -141,6 +148,7 @@
                                 </span>
                                 <span class="tb-divider"></span>
                                 <span class="tb-btn-mock text-danger">✕</span>
+                                <span class="tb-btn-mock" title="Mais ações / More actions">…</span>
                             </div>
                         </div>
                     </div>
@@ -148,6 +156,68 @@
             </div>
         </div>
     </header>
+
+    <section class="updates-section" id="updates">
+        <div class="section-container">
+            <div class="section-header">
+                <p class="release-label">2.5.0 · <time datetime="2026-09-08">08.09.2026</time></p>
+                <h2 class="section-title">
+                    <span class="lang-el" lang="pt">Mais controle, <span class="text-gradient">menos cliques</span></span>
+                    <span class="lang-el" lang="en">More control, <span class="text-gradient">fewer clicks</span></span>
+                </h2>
+                <p class="section-subtitle">
+                    <span class="lang-el" lang="pt">As novidades da versão 2.5.0 para editar e revisar no Writer.</span>
+                    <span class="lang-el" lang="en">What's new in version 2.5.0 for editing and reviewing in Writer.</span>
+                </p>
+            </div>
+            <div class="features-grid">
+                <article class="glass-card feature-card">
+                    <div class="feature-icon-wrapper" aria-hidden="true">…</div>
+                    <h3 class="feature-card-title"><span class="lang-el" lang="pt">Mais ações</span><span class="lang-el" lang="en">More actions</span></h3>
+                    <p class="feature-card-text">
+                        <span class="lang-el" lang="pt">O botão … reúne comandos de Texto, Parágrafo, Links e revisão e Estilos, com nomes e disponibilidade informados pelo Writer.</span>
+                        <span class="lang-el" lang="en">The … button groups Text, Paragraph, Links and review, and Styles commands, with labels and availability provided by Writer.</span>
+                    </p>
+                    <ul class="release-list">
+                        <li><span class="lang-el" lang="pt">Maiúsculas, minúsculas e outras conversões de caixa.</span><span class="lang-el" lang="en">Uppercase, lowercase, and other case conversions.</span></li>
+                        <li><span class="lang-el" lang="pt">Marcadores, numeração, recuos e entrelinha.</span><span class="lang-el" lang="en">Bullets, numbering, indents, and line spacing.</span></li>
+                        <li><span class="lang-el" lang="pt">Links, comentários, pincel de formatação, sinônimos e contagem de palavras.</span><span class="lang-el" lang="en">Links, comments, clone formatting, thesaurus, and word count.</span></li>
+                        <li><span class="lang-el" lang="pt">Corpo de texto, Título 1–3, Título e Subtítulo, conforme o documento.</span><span class="lang-el" lang="en">Body Text, Heading 1–3, Title, and Subtitle, when present in the document.</span></li>
+                    </ul>
+                </article>
+                <article class="glass-card feature-card">
+                    <div class="feature-icon-wrapper" aria-hidden="true">⌨</div>
+                    <h3 class="feature-card-title"><span class="lang-el" lang="pt">Atalhos do seu jeito</span><span class="lang-el" lang="en">Your own shortcuts</span></h3>
+                    <p class="feature-card-text">
+                        <span class="lang-el" lang="pt">Em Ravi Mini Toolbar → Configurar atalhos…, escolha combinações para abrir e focar a barra, abrir Mais ações ou alternar a barra automática.</span>
+                        <span class="lang-el" lang="en">In Ravi Mini Toolbar → Configure shortcuts…, choose keys to open and focus the toolbar, open More actions, or toggle automatic display.</span>
+                    </p>
+                    <ul class="release-list">
+                        <li><span class="lang-el" lang="pt">Verificação de conflitos com atalhos do LibreOffice antes de aplicar.</span><span class="lang-el" lang="en">Checks for conflicts with LibreOffice shortcuts before applying.</span></li>
+                        <li><span class="lang-el" lang="pt">Nenhum atalho é atribuído na instalação; você escolhe quando ativá-lo.</span><span class="lang-el" lang="en">No shortcut is assigned during installation; you choose when to enable it.</span></li>
+                        <li><span class="lang-el" lang="pt">Tab percorre os controles; Enter confirma e Escape fecha.</span><span class="lang-el" lang="en">Tab moves between controls; Enter confirms and Escape closes.</span></li>
+                    </ul>
+                </article>
+                <article class="glass-card feature-card">
+                    <div class="feature-icon-wrapper" aria-hidden="true">Aa</div>
+                    <h3 class="feature-card-title"><span class="lang-el" lang="pt">Encontre sua fonte</span><span class="lang-el" lang="en">Find your font</span></h3>
+                    <p class="feature-card-text">
+                        <span class="lang-el" lang="pt">Veja cada nome desenhado na própria fonte. Filtre pela busca e percorra a lista com a barra de rolagem ou pelo teclado.</span>
+                        <span class="lang-el" lang="en">See each name rendered in its own font. Search by name and browse with the scrollbar or keyboard.</span>
+                    </p>
+                    <ul class="release-list">
+                        <li><span class="lang-el" lang="pt">Abra pela seta do seletor ou com ↓ / F4 no campo de fonte.</span><span class="lang-el" lang="en">Open with the picker arrow or ↓ / F4 in the font field.</span></li>
+                        <li><span class="lang-el" lang="pt">Clique ou pressione Enter para aplicar; Escape cancela.</span><span class="lang-el" lang="en">Click or press Enter to apply; Escape cancels.</span></li>
+                        <li><span class="lang-el" lang="pt">Prévias das fontes disponíveis no LibreOffice, em linhas planas e sem relevo.</span><span class="lang-el" lang="en">Previews of fonts available in LibreOffice, in flat rows without raised borders.</span></li>
+                    </ul>
+                </article>
+            </div>
+            <p class="release-note">
+                <span class="lang-el" lang="pt">Também nesta versão: botão de marcadores na barra principal e ajustes de sombra e foco no Windows. A abertura manual exige texto selecionado no Writer; sinônimos dependem dos dicionários instalados.</span>
+                <span class="lang-el" lang="en">Also in this version: a bullets button on the main toolbar and shadow and focus fixes on Windows. Manual opening requires selected text in Writer; thesaurus availability depends on installed dictionaries.</span>
+            </p>
+        </div>
+    </section>
 
     <!-- Demo Section (Interactive Simulator) -->
     <section class="demo-section" id="demo">
@@ -158,8 +228,8 @@
                     <span class="lang-el" lang="en">Try the <span class="text-gradient">Interactive Simulator</span></span>
                 </h2>
                 <p class="section-subtitle">
-                    <span class="lang-el" lang="pt">Selecione qualquer trecho de texto no documento abaixo com o mouse ou teclado para ver a extensão em ação!</span>
-                    <span class="lang-el" lang="en">Highlight any text snippet in the document below using your mouse to see the toolbar in action!</span>
+                    <span class="lang-el" lang="pt">Selecione um trecho abaixo para experimentar a formatação básica no navegador. Mais ações, atalhos e a busca de fontes estão disponíveis na extensão para Writer.</span>
+                    <span class="lang-el" lang="en">Select a passage below to try basic formatting in your browser. More actions, shortcuts, and font search are available in the Writer extension.</span>
                 </p>
             </div>
 
@@ -182,8 +252,8 @@
                     <div class="editor-area" id="editor-area" contenteditable="true">
                         <p><strong><span class="lang-el" lang="pt">Olá! Seja bem-vindo ao teste interativo.</span><span class="lang-el" lang="en">Hello! Welcome to the interactive test.</span></strong></p>
                         <p>
-                            <span class="lang-el" lang="pt">Esta é uma simulação fiel do LibreOffice. Para experimentar o <strong>Ravi MiniToolbar</strong>, faça o seguinte: use o cursor do seu mouse para <span class="highlight-demo">selecionar qualquer palavra ou frase</span> deste parágrafo. Assim que soltar o mouse, a nossa barra elegante aparecerá instantaneamente flutuando bem pertinho do seu cursor!</span>
-                            <span class="lang-el" lang="en">This is a realistic LibreOffice editor emulation. To experience the <strong>Ravi MiniToolbar</strong>, do the following: use your mouse to <span class="highlight-demo">highlight any word or sentence</span> in this paragraph. The moment you release your mouse, our beautiful floating toolbar will pop up right next to your selection!</span>
+                            <span class="lang-el" lang="pt">Esta é uma demonstração simplificada do <strong>Ravi MiniToolbar</strong>. Use o mouse ou o teclado para <span class="highlight-demo">selecionar qualquer palavra ou frase</span> deste parágrafo. A barra de formatação aparecerá perto da seleção.</span>
+                            <span class="lang-el" lang="en">This is a simplified <strong>Ravi MiniToolbar</strong> demo. Use your mouse or keyboard to <span class="highlight-demo">select any word or sentence</span> in this paragraph. The formatting toolbar will appear near your selection.</span>
                         </p>
                         <p>
                             <span class="lang-el" lang="pt">Você pode aplicar <em>Itálico</em>, mudar o tamanho da fonte para 16, pintar o texto de azul ou usar o marca-texto amarelo. Ao clicar fora ou voltar a digitar, a barra some suavemente sem atrapalhar seu fluxo.</span>
@@ -349,8 +419,8 @@
                         <span class="lang-el" lang="en">Smart Contextual Display</span>
                     </h3>
                     <p class="feature-card-text">
-                        <span class="lang-el" lang="pt">A barra surge de forma automática e precisa logo abaixo do cursor assim que você seleciona qualquer palavra ou frase. Sem desviar sua atenção.</span>
-                        <span class="lang-el" lang="en">The toolbar appears automatically and precisely right below the text the moment you highlight a word or phrase. Keeps your focus locked in.</span>
+                        <span class="lang-el" lang="pt">Selecione uma palavra ou frase no Writer para abrir a barra perto do texto. Prefere o teclado? Configure um atalho para abri-la e focar o seletor de fonte sem perder a seleção.</span>
+                        <span class="lang-el" lang="en">Select a word or phrase in Writer to open the toolbar beside your text. Prefer the keyboard? Configure a shortcut to open it and focus the font picker while keeping your selection.</span>
                     </p>
                 </div>
 
@@ -380,12 +450,12 @@
                         </svg>
                     </div>
                     <h3 class="feature-card-title">
-                        <span class="lang-el" lang="pt">Visual Moderno e Fluido</span>
-                        <span class="lang-el" lang="en">Modern Premium Look</span>
+                        <span class="lang-el" lang="pt">Temas Claro e Escuro</span>
+                        <span class="lang-el" lang="en">Light and Dark Themes</span>
                     </h3>
                     <p class="feature-card-text">
-                        <span class="lang-el" lang="pt">Visual escuro moderno que combina com qualquer tema. Ela reconhece automaticamente as formatações existentes no texto selecionado e destaca os botões correspondentes em azul.</span>
-                        <span class="lang-el" lang="en">A sleek dark theme that blends beautifully with your document. It even recognizes formatting (like Bold) and highlights buttons in blue.</span>
+                        <span class="lang-el" lang="pt">Escolha entre temas claro e escuro e dois tamanhos. Ícones vetoriais sem molduras em relevo e destaques verdes ajudam a identificar a formatação ativa. No Windows, a barra tem contorno arredondado.</span>
+                        <span class="lang-el" lang="en">Choose light or dark themes and two sizes. Vector icons without raised borders and green highlights identify active formatting. On Windows, the toolbar has a rounded outline.</span>
                     </p>
                 </div>
 
@@ -403,8 +473,8 @@
                         <span class="lang-el" lang="en">Drag &amp; Drop Freedom</span>
                     </h3>
                     <p class="feature-card-text">
-                        <span class="lang-el" lang="pt">A barra de ferramentas não precisa cobrir seu conteúdo. Você pode clicar em qualquer lugar e arrastá-la livremente para a posição ideal na sua tela.</span>
-                        <span class="lang-el" lang="en">No screen blockages. If the toolbar ever covers important text, you can easily click and drag it to any other position on the screen.</span>
+                        <span class="lang-el" lang="pt">Arraste a barra para uma posição conveniente enquanto formata. Ao abrir uma nova seleção, a posição volta a ser calculada perto do texto.</span>
+                        <span class="lang-el" lang="en">Drag the toolbar to a convenient position while formatting. When you open a new selection, its position is calculated again beside the text.</span>
                     </p>
                 </div>
 
@@ -421,8 +491,8 @@
                         <span class="lang-el" lang="en">Colors, Highlights &amp; Sizes</span>
                     </h3>
                     <p class="feature-card-text">
-                        <span class="lang-el" lang="pt">Ajuste de fontes, cores de letras, realce de marcadores com uma paleta rica de 24 cores, estilos como negrito, itálico, sobrescrito e alteração rápida de tamanho.</span>
-                        <span class="lang-el" lang="en">Adjust font family, font size, text colors and marker highlights with a 24-color palette, styles like bold, italic, superscript and rapid size increments.</span>
+                        <span class="lang-el" lang="pt">Ajuste fonte, tamanho, cor do texto e realce. Aplique negrito, itálico, sublinhado, tachado, sobrescrito e subscrito. A paleta também oferece cor automática e remoção de realce.</span>
+                        <span class="lang-el" lang="en">Adjust font, size, text color, and highlighting. Apply bold, italic, underline, strikethrough, superscript, and subscript. The palette also offers automatic text color and highlight removal.</span>
                     </p>
                 </div>
 
@@ -438,8 +508,8 @@
                         <span class="lang-el" lang="en">Quick Format Clear</span>
                     </h3>
                     <p class="feature-card-text">
-                        <span class="lang-el" lang="pt">Errou na formatação? O botão de limpeza rápida remove instantaneamente todas as alterações diretas, restaurando o texto ao estilo padrão do documento.</span>
-                        <span class="lang-el" lang="en">Made a formatting mistake? The quick clear button instantly strips away all custom direct styling, reverting the text to its original default.</span>
+                        <span class="lang-el" lang="pt">Remova a formatação direta da seleção para voltar à aparência definida pelos estilos aplicados ao texto.</span>
+                        <span class="lang-el" lang="en">Remove direct formatting from the selection to restore the appearance defined by its applied styles.</span>
                     </p>
                 </div>
             </div>
@@ -465,12 +535,12 @@
                 <div class="step-card">
                     <div class="step-num">01</div>
                     <h3 class="step-title">
-                        <span class="lang-el" lang="pt">Ative o Menu</span>
-                        <span class="lang-el" lang="en">Enable the Menu</span>
+                        <span class="lang-el" lang="pt">Instale a Extensão</span>
+                        <span class="lang-el" lang="en">Install the Extension</span>
                     </h3>
                     <p class="step-text">
-                        <span class="lang-el" lang="pt">Um novo menu "Ravi Mini Toolbar" aparecerá no topo do LibreOffice. Ative a barra e defina a exibição de ícones (recomendamos ícones pequenos!).</span>
-                        <span class="lang-el" lang="en">A new menu named "Ravi Mini Toolbar" will appear in the top bar. Turn the tool on and choose your icon size (small is recommended).</span>
+                        <span class="lang-el" lang="pt">Baixe o MiniToolbar.oxt 2.5.0, adicione-o pelo gerenciador de extensões do LibreOffice e reinicie quando solicitado. No Writer, o menu Ravi Mini Toolbar permite escolher tema, idioma e tamanho.</span>
+                        <span class="lang-el" lang="en">Download MiniToolbar.oxt 2.5.0, add it through LibreOffice's Extension Manager, and restart when prompted. In Writer, the Ravi Mini Toolbar menu lets you choose the theme, language, and size.</span>
                     </p>
                 </div>
 
@@ -482,8 +552,8 @@
                         <span class="lang-el" lang="en">Highlight Text</span>
                     </h3>
                     <p class="step-text">
-                        <span class="lang-el" lang="pt">Selecione qualquer palavra ou parágrafo que queira editar usando o mouse ou os atalhos de teclado habituais (como Shift + setas).</span>
-                        <span class="lang-el" lang="en">Highlight any word or phrase you want to modify using your mouse or keyboard shortcuts (Shift + Arrow keys).</span>
+                        <span class="lang-el" lang="pt">Selecione um trecho com o mouse ou Shift + setas. A barra aparece quando o modo automático está ativo. Para usar o teclado, defina a ação Abrir / focar barra em Configurar atalhos….</span>
+                        <span class="lang-el" lang="en">Select text with your mouse or Shift + Arrow keys. The toolbar appears when automatic mode is enabled. To use the keyboard, assign Open / focus toolbar in Configure shortcuts….</span>
                     </p>
                 </div>
 
@@ -495,8 +565,8 @@
                         <span class="lang-el" lang="en">Format &amp; Type</span>
                     </h3>
                     <p class="step-text">
-                        <span class="lang-el" lang="pt">A barra surgirá pertinho da seleção. Aplique os estilos desejados. Continue escrevendo ou clique fora para a barra desaparecer de forma fluida.</span>
-                        <span class="lang-el" lang="en">The toolbar pops up. Apply changes instantly, then keep typing or click away to make it disappear cleanly without breaks.</span>
+                        <span class="lang-el" lang="pt">Busque uma fonte ou use … para converter caixa, organizar listas, aplicar estilos e revisar. Comandos de parágrafo afetam os parágrafos selecionados. Pressione Escape para fechar a barra.</span>
+                        <span class="lang-el" lang="en">Search for a font or use … to change case, organize lists, apply styles, and review. Paragraph commands affect the selected paragraphs. Press Escape to close the toolbar.</span>
                     </p>
                 </div>
             </div>
@@ -515,11 +585,11 @@
                 <span class="lang-el" lang="en">Download the Ravi Mini Toolbar extension today and experience a faster, more professional editing layout.</span>
             </p>
             <div class="cta-buttons">
-                <a href="https://github.com/Ravichalita/Ravi-Minitoolbar/releases" class="btn btn-primary btn-large" target="_blank">
+                <a href="MiniToolbar.oxt" download="MiniToolbar.oxt" class="btn btn-primary btn-large">
                     <span class="lang-el" lang="pt">Baixar Agora (Grátis)</span>
                     <span class="lang-el" lang="en">Get it Now (Free)</span>
                 </a>
-                <a href="https://github.com/Ravichalita/Ravi-Minitoolbar" class="btn btn-secondary btn-large" target="_blank">
+                <a href="https://github.com/Ravichalita/Ravi-Minitoolbar" class="btn btn-secondary btn-large" target="_blank" rel="noopener noreferrer">
                     <span class="lang-el" lang="pt">Ver no GitHub</span>
                     <span class="lang-el" lang="en">View GitHub Repo</span>
                 </a>
@@ -536,8 +606,8 @@
                 <span class="lang-el" lang="en">Distributed for free under open source license.</span>
             </p>
             <p class="author-credits">
-                <span class="lang-el" lang="pt">Criado por <a href="https://github.com/ravichalita" target="_blank" class="footer-link">ravichalita</a></span>
-                <span class="lang-el" lang="en">Created by <a href="https://github.com/ravichalita" target="_blank" class="footer-link">ravichalita</a></span>
+                <span class="lang-el" lang="pt">Criado por <a href="https://github.com/ravichalita" target="_blank" rel="noopener noreferrer" class="footer-link">ravichalita</a></span>
+                <span class="lang-el" lang="en">Created by <a href="https://github.com/ravichalita" target="_blank" rel="noopener noreferrer" class="footer-link">ravichalita</a></span>
             </p>
         </div>
     </footer>
@@ -553,6 +623,6 @@
     </svg>
 
     <!-- Script file -->
-    <script src="script.js"></script>
+    <script src="script.js?v=2.5.0"></script>
 </body>
 </html>

@@ -7,8 +7,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const pageTitle = document.getElementById('page-title');
 
     const titles = {
-        pt: 'Ravi Mini Toolbar — Extensão para LibreOffice',
-        en: 'Ravi Mini Toolbar — LibreOffice Extension'
+        pt: 'Ravi Mini Toolbar 2.5.0 — Extensão para LibreOffice Writer',
+        en: 'Ravi Mini Toolbar 2.5.0 — LibreOffice Writer Extension'
     };
 
     function setLanguage(lang) {
