@@ -15,3 +15,6 @@ env/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Website simulator test dependencies
+tests/simulator/node_modules/

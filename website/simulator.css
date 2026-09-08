@@ -1,0 +1,149 @@
+.simulator-wrapper { display: flex; justify-content: center; margin-top: 40px; }
+#simulator {
+    --sim-bg: #242628;
+    --sim-text: #f1f2f3;
+    --sim-muted: #c4c8cb;
+    --sim-border: #4b5055;
+    --sim-hover: #383d41;
+    --sim-active: #355a3c;
+    --sim-accent: #b5e7bf;
+    width: 100%; max-width: 980px; position: relative;
+    background: #202326; border-radius: 16px;
+    backdrop-filter: none; -webkit-backdrop-filter: none;
+    overflow: visible; box-shadow: var(--shadow-lg);
+}
+#simulator.sim-light {
+    --sim-bg: #f6f7f8; --sim-text: #25292d; --sim-muted: #535b61;
+    --sim-border: #bfc6ca; --sim-hover: #e7ebed; --sim-active: #d8efde; --sim-accent: #1e6534;
+}
+#simulator [hidden] { display: none !important; }
+#simulator button, #simulator input, #simulator select, #simulator textarea { font: inherit; }
+#simulator button:focus-visible, #simulator summary:focus-visible,
+#simulator input:focus-visible, #simulator select:focus-visible, #simulator textarea:focus-visible {
+    outline: 2px solid #5ab873; outline-offset: 2px;
+}
+#simulator button:disabled { cursor: not-allowed; opacity: .5; }
+#simulator .sim-header {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 16px 22px; border-bottom: 1px solid #454b4f;
+}
+#simulator .sim-title { color: #f1f2f3; font-weight: 600; font-size: 1rem; }
+#simulator .sim-version { margin-left: 8px; color: #b5e7bf; font-size: .875rem; }
+#simulator .sim-controls-row {
+    display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 14px 22px;
+    color: #f1f2f3; font-size: .875rem;
+}
+#simulator .sim-control {
+    border: 1px solid var(--sim-border); border-radius: 6px;
+    padding: 7px 11px; background: var(--sim-bg); color: var(--sim-text);
+    font-size: .875rem; line-height: 1.4;
+}
+#simulator .sim-control:hover:not(:disabled) { background: var(--sim-hover); }
+#simulator .sim-check { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+#simulator input[type="checkbox"] { width: 17px; height: 17px; accent-color: #44a622; }
+#simulator .editor-area {
+    background: #fff; color: #242628; font-family: Arial, sans-serif;
+    font-size: 12pt; line-height: 1.6; padding: 42px 48px; min-height: 360px;
+    outline: none; overflow-wrap: anywhere; caret-color: #242628;
+}
+#simulator .editor-area:focus-visible { box-shadow: inset 0 0 0 2px #5ab873; }
+#simulator .editor-area ::selection, #simulator .editor-area::selection { background: #cee9d5; color: inherit; }
+#simulator .editor-area p { margin: 0 0 18px; }
+#simulator .editor-area h1, #simulator .editor-area h2, #simulator .editor-area h3 {
+    font-family: inherit; color: inherit; margin: 0 0 18px; line-height: 1.3;
+}
+#simulator .editor-area h1 { font-size: 2em; }
+#simulator .editor-area h2 { font-size: 1.5em; }
+#simulator .editor-area h3 { font-size: 1.17em; }
+#simulator .editor-area ul { list-style: disc; }
+#simulator .editor-area ol { list-style: decimal; }
+#simulator .editor-area ul, #simulator .editor-area ol { padding-left: 1.75em; margin-bottom: 18px; }
+#simulator .editor-area a { color: #176c41; text-decoration: underline; }
+#simulator .editor-area .sim-document-title { font-size: 2.25em; font-weight: 600; line-height: 1.2; }
+#simulator .editor-area .sim-document-subtitle { font-size: 1.4em; color: #606970; }
+#simulator .interactive-toolbar {
+    position: fixed; display: flex; align-items: center; gap: 3px;
+    width: max-content; max-width: calc(100vw - 16px); flex-wrap: wrap;
+    background: var(--sim-bg); color: var(--sim-text); padding: 8px;
+    border: 1px solid var(--sim-border); border-radius: 11px;
+    box-shadow: 0 8px 25px #0005, 0 2px 5px #0002;
+    z-index: 1100;
+}
+#simulator .sim-icon {
+    width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center;
+    border: 1px solid transparent; border-radius: 6px; color: var(--sim-text); flex-shrink: 0;
+}
+#simulator .sim-icon:hover { background: var(--sim-hover); }
+#simulator .sim-icon.is-active { background: var(--sim-active); color: var(--sim-accent); }
+#simulator .sim-divider { height: 20px; width: 1px; margin: 0 4px; background: var(--sim-border); flex-shrink: 0; }
+#simulator .sim-font-trigger, #simulator .sim-size {
+    background: #fff; color: #202326; border: 1px solid #aab2b8; border-radius: 4px;
+    height: 30px; padding: 3px 7px; font-size: .875rem;
+}
+#simulator .sim-font-trigger { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 142px; }
+#simulator #sim-font-name { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+#simulator .sim-size { width: 60px; }
+#simulator .sim-popup {
+    position: fixed; z-index: 1101; width: 280px; max-width: calc(100vw - 16px);
+    max-height: min(480px, calc(100dvh - 20px)); overflow-y: auto; overscroll-behavior: contain;
+    background: var(--sim-bg); color: var(--sim-text); border: 1px solid var(--sim-border);
+    border-radius: 10px; box-shadow: 0 8px 28px #0005; padding: 8px;
+    font-size: .875rem;
+}
+#simulator .sim-popup-help { color: var(--sim-muted); font-size: .875rem; line-height: 1.5; margin: 12px 4px 4px; }
+#simulator .sim-font-panel { width: 310px; }
+#simulator #sim-font-search {
+    width: 100%; padding: 9px 10px; border: 1px solid var(--sim-border); border-radius: 5px;
+    background: var(--sim-bg); color: var(--sim-text); margin-bottom: 8px;
+}
+#simulator #sim-font-search::placeholder { color: var(--sim-muted); }
+#simulator .sim-font-list { max-height: 252px; overflow-y: auto; overscroll-behavior: contain; }
+#simulator .sim-font-option {
+    display: block; width: 100%; min-height: 36px; padding: 5px 10px; text-align: left;
+    color: var(--sim-text); border: 0; border-radius: 0; font-size: 1rem;
+}
+#simulator .sim-font-option:hover, #simulator .sim-font-option:focus { background: var(--sim-active); color: var(--sim-accent); }
+#simulator .sim-more-panel { width: 302px; }
+#simulator .sim-more-panel details + details { border-top: 1px solid var(--sim-border); margin-top: 4px; padding-top: 4px; }
+#simulator .sim-more-panel summary { padding: 10px 8px; font-weight: 600; cursor: pointer; }
+#simulator .sim-menu-item {
+    display: block; width: 100%; padding: 9px 10px; text-align: left; border-radius: 4px;
+    color: var(--sim-text); line-height: 1.4; font-size: .875rem;
+}
+#simulator .sim-menu-item:hover:not(:disabled) { background: var(--sim-hover); }
+#simulator .sim-color-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; padding: 10px; }
+#simulator .sim-swatch { width: 28px; height: 28px; border-radius: 50%; border: 1px solid #888; }
+#simulator .sim-status { padding: 16px 22px 8px; color: #c9e9cf; font-size: .875rem; min-height: 44px; }
+#simulator .sim-limit { padding: 0 22px 18px; color: #c4c8cb; font-size: .875rem; line-height: 1.5; }
+#simulator .sim-dialog {
+    width: min(480px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); overflow: auto;
+    margin: auto; padding: 26px; border-radius: 12px; border: 1px solid var(--sim-border);
+    background: var(--sim-bg); color: var(--sim-text); box-shadow: 0 15px 60px #0006;
+}
+#simulator .sim-dialog::backdrop { background: #0008; }
+#simulator .sim-dialog h3 { font-size: 1.3rem; margin-bottom: 20px; }
+#simulator .sim-field { display: flex; flex-direction: column; gap: 7px; margin-bottom: 16px; font-size: .875rem; }
+#simulator .sim-field input, #simulator .sim-field select, #simulator .sim-field textarea {
+    width: 100%; padding: 10px; border: 1px solid var(--sim-border); border-radius: 5px;
+    background: var(--sim-bg); color: var(--sim-text);
+}
+#simulator .sim-field textarea { resize: vertical; }
+#simulator .sim-modifiers { display: flex; gap: 18px; margin: 16px 0; }
+#simulator .sim-modifiers label { display: flex; align-items: center; gap: 6px; }
+#simulator .sim-dialog-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
+#simulator .sim-primary { background: var(--sim-active); color: var(--sim-accent); }
+#simulator #sim-dialog-error { color: #ed967f; margin-top: 12px; font-size: .875rem; }
+#simulator.sim-light #sim-dialog-error { color: #a32918; }
+#simulator .sim-counts { display: grid; grid-template-columns: 1fr auto; gap: 12px; }
+#simulator .sim-counts dd { font-weight: 700; font-size: 1.3rem; }
+#simulator .sim-comments { padding: 22px; color: #f1f2f3; }
+#simulator .sim-comments h3 { font-size: 1rem; margin-bottom: 14px; }
+#simulator .sim-comments article { padding: 16px; background: #2b3034; border-radius: 8px; margin-bottom: 12px; overflow-wrap: anywhere; }
+#simulator .sim-comments blockquote { border-left: 3px solid #70b87b; padding-left: 12px; color: #c4c8cb; margin-bottom: 10px; font-size: .875rem; }
+#simulator .sim-comments p { white-space: pre-wrap; margin-bottom: 12px; }
+@media (max-width: 768px) {
+    #simulator .interactive-toolbar { left: 8px !important; right: 8px; top: auto !important; bottom: 10px; width: auto; justify-content: center; }
+    #simulator .sim-divider { display: none; }
+    #simulator .editor-area { padding: 26px; }
+    #simulator .sim-controls-row { gap: 10px; padding: 12px; }
+}

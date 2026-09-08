@@ -1,0 +1,11 @@
+{
+  "name": "mini-toolbar-simulator-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-timeout=15000 ../test_simulator.mjs ./selection.test.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "30.0.1"
+  }
+}

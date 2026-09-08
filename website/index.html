@@ -22,7 +22,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=2.5.0">
+    <link rel="stylesheet" href="style.css?v=2.5.0-sim1">
+    <link rel="stylesheet" href="simulator.css?v=2.5.0-sim1">
 </head>
 <body class="lang-pt">
     <!-- Navbar -->
@@ -224,169 +225,18 @@
         <div class="section-container">
             <div class="section-header">
                 <h2 class="section-title">
-                    <span class="lang-el" lang="pt">Experimente o <span class="text-gradient">Simulador Interativo</span></span>
-                    <span class="lang-el" lang="en">Try the <span class="text-gradient">Interactive Simulator</span></span>
+                    <span class="lang-el" lang="pt">Experimente a <span class="text-gradient">Mini Toolbar 2.5.0</span></span>
+                    <span class="lang-el" lang="en">Try <span class="text-gradient">Mini Toolbar 2.5.0</span></span>
                 </h2>
                 <p class="section-subtitle">
-                    <span class="lang-el" lang="pt">Selecione um trecho abaixo para experimentar a formatação básica no navegador. Mais ações, atalhos e a busca de fontes estão disponíveis na extensão para Writer.</span>
-                    <span class="lang-el" lang="en">Select a passage below to try basic formatting in your browser. More actions, shortcuts, and font search are available in the Writer extension.</span>
+                    <span class="lang-el" lang="pt">Selecione um trecho e explore fontes com busca e prévias, marcadores e o menu Mais ações. Configure um atalho para abrir a barra pelo teclado.</span>
+                    <span class="lang-el" lang="en">Select a passage and explore searchable font previews, bullets, and More actions. Configure a shortcut to open the toolbar with your keyboard.</span>
                 </p>
             </div>
-
             <div class="simulator-wrapper">
-                <div class="simulator-window glass-card">
-                    <!-- Simulator Window Header -->
-                    <div class="sim-header">
-                        <div class="sim-controls">
-                            <span class="sim-dot close"></span>
-                            <span class="sim-dot minimize"></span>
-                            <span class="sim-dot expand"></span>
-                        </div>
-                        <div class="sim-title">
-                            <span class="lang-el" lang="pt">Documento.odt — LibreOffice Writer</span>
-                            <span class="lang-el" lang="en">Document.odt — LibreOffice Writer</span>
-                        </div>
-                    </div>
-                    
-                    <!-- Editor Area -->
-                    <div class="editor-area" id="editor-area" contenteditable="true">
-                        <p><strong><span class="lang-el" lang="pt">Olá! Seja bem-vindo ao teste interativo.</span><span class="lang-el" lang="en">Hello! Welcome to the interactive test.</span></strong></p>
-                        <p>
-                            <span class="lang-el" lang="pt">Esta é uma demonstração simplificada do <strong>Ravi MiniToolbar</strong>. Use o mouse ou o teclado para <span class="highlight-demo">selecionar qualquer palavra ou frase</span> deste parágrafo. A barra de formatação aparecerá perto da seleção.</span>
-                            <span class="lang-el" lang="en">This is a simplified <strong>Ravi MiniToolbar</strong> demo. Use your mouse or keyboard to <span class="highlight-demo">select any word or sentence</span> in this paragraph. The formatting toolbar will appear near your selection.</span>
-                        </p>
-                        <p>
-                            <span class="lang-el" lang="pt">Você pode aplicar <em>Itálico</em>, mudar o tamanho da fonte para 16, pintar o texto de azul ou usar o marca-texto amarelo. Ao clicar fora ou voltar a digitar, a barra some suavemente sem atrapalhar seu fluxo.</span>
-                            <span class="lang-el" lang="en">You can apply <em>Italics</em>, change font size to 16, paint the text blue, or use the yellow background highlight. When you click away or type, the toolbar disappears cleanly.</span>
-                        </p>
-                    </div>
-
-                    <!-- Interactive Floating Mini Toolbar -->
-                    <div class="interactive-toolbar" id="interactive-toolbar">
-                        <!-- Font Family -->
-                        <div class="tb-dropdown" id="tb-font-dropdown">
-                            <div class="tb-dropdown-trigger" id="current-font">Arial</div>
-                            <div class="tb-dropdown-menu">
-                                <div class="tb-dropdown-item" data-value="Arial">Arial</div>
-                                <div class="tb-dropdown-item" data-value="Inter">Inter</div>
-                                <div class="tb-dropdown-item" data-value="Outfit">Outfit</div>
-                                <div class="tb-dropdown-item" data-value="Times New Roman">Times New Roman</div>
-                                <div class="tb-dropdown-item" data-value="Courier New">Courier New</div>
-                            </div>
-                        </div>
-
-                        <!-- Font Size Dropdown -->
-                        <div class="tb-dropdown size-dropdown" id="tb-size-dropdown">
-                            <div class="tb-dropdown-trigger" id="current-size">12</div>
-                            <div class="tb-dropdown-menu size-menu">
-                                <div class="tb-dropdown-item" data-value="10">10</div>
-                                <div class="tb-dropdown-item" data-value="12">12</div>
-                                <div class="tb-dropdown-item" data-value="14">14</div>
-                                <div class="tb-dropdown-item" data-value="16">16</div>
-                                <div class="tb-dropdown-item" data-value="18">18</div>
-                                <div class="tb-dropdown-item" data-value="24">24</div>
-                            </div>
-                        </div>
-
-                        <!-- Up/Down Size buttons (Exactly identical to real extension) -->
-                        <button class="tb-btn" id="btn-down" title="Diminuir tamanho da fonte">A▾</button>
-                        <button class="tb-btn" id="btn-up" title="Aumentar tamanho da fonte">A▴</button>
-
-                        <span class="tb-divider"></span>
-
-                        <!-- Style buttons -->
-                        <button class="tb-btn" id="btn-bold" title="Bold / Negrito">B</button>
-                        <button class="tb-btn" id="btn-italic" title="Italic / Itálico">I</button>
-                        <button class="tb-btn" id="btn-underline" title="Underline / Sublinhado">U</button>
-                        <button class="tb-btn" id="btn-strike" title="Strikethrough / Tachado">S</button>
-                        <button class="tb-btn" id="btn-superscript" title="Superscript / Sobrescrito">x²</button>
-                        <button class="tb-btn" id="btn-subscript" title="Subscript / Subscrito">x₂</button>
-
-                        <span class="tb-divider"></span>
-
-                        <!-- Alignment Menu -->
-                        <div class="tb-btn-color-wrapper">
-                            <button class="tb-btn" id="btn-align" title="Alignment / Alinhamento">|≡</button>
-                            <div class="align-menu" id="align-menu">
-                                <button class="align-opt" data-align="left" title="Left">|≡</button>
-                                <button class="align-opt" data-align="center" title="Center"> ≡ </button>
-                                <button class="align-opt" data-align="right" title="Right">≡|</button>
-                                <button class="align-opt" data-align="justify" title="Justify">|≡|</button>
-                            </div>
-                        </div>
-
-                        <!-- Colors and highlights -->
-                        <div class="tb-btn-color-wrapper">
-                            <button class="tb-btn" id="btn-font-color" title="Font Color / Cor da Fonte">
-                                <span class="color-letter">A̲</span>
-                                <span class="color-indicator" id="font-color-indicator" style="background-color: #ff4757;"></span>
-                            </button>
-                            <div class="color-palette" id="font-color-palette">
-                                <div class="color-swatch" style="background-color: #000000;"></div>
-                                <div class="color-swatch" style="background-color: #434343;"></div>
-                                <div class="color-swatch" style="background-color: #888888;"></div>
-                                <div class="color-swatch" style="background-color: #CCCCCC;"></div>
-                                <div class="color-swatch" style="background-color: #FFFFFF;"></div>
-                                <div class="color-swatch" style="background-color: #FF0000;"></div>
-                                <div class="color-swatch" style="background-color: #FF9900;"></div>
-                                <div class="color-swatch" style="background-color: #FFFF00;"></div>
-                                <div class="color-swatch" style="background-color: #00CC00;"></div>
-                                <div class="color-swatch" style="background-color: #00CCFF;"></div>
-                                <div class="color-swatch" style="background-color: #0066FF;"></div>
-                                <div class="color-swatch" style="background-color: #9933FF;"></div>
-                                <div class="color-swatch" style="background-color: #CC0000;"></div>
-                                <div class="color-swatch" style="background-color: #996600;"></div>
-                                <div class="color-swatch" style="background-color: #009900;"></div>
-                                <div class="color-swatch" style="background-color: #006666;"></div>
-                                <div class="color-swatch" style="background-color: #003399;"></div>
-                                <div class="color-swatch" style="background-color: #660099;"></div>
-                                <div class="color-swatch" style="background-color: #FF9999;"></div>
-                                <div class="color-swatch" style="background-color: #FFCC99;"></div>
-                                <div class="color-swatch" style="background-color: #FFFF99;"></div>
-                                <div class="color-swatch" style="background-color: #99FF99;"></div>
-                                <div class="color-swatch" style="background-color: #99CCFF;"></div>
-                                <div class="color-swatch" style="background-color: #CC99FF;"></div>
-                            </div>
-                        </div>
-
-                        <div class="tb-btn-color-wrapper">
-                            <button class="tb-btn" id="btn-bg-color" title="Highlight Color / Realce de Fundo">
-                                <span class="color-letter">ab</span>
-                                <span class="color-indicator" id="bg-color-indicator" style="background-color: #ffff2e;"></span>
-                            </button>
-                            <div class="color-palette" id="bg-color-palette">
-                                <div class="color-swatch" style="background-color: transparent;" title="No Color"></div>
-                                <div class="color-swatch" style="background-color: #434343;"></div>
-                                <div class="color-swatch" style="background-color: #888888;"></div>
-                                <div class="color-swatch" style="background-color: #CCCCCC;"></div>
-                                <div class="color-swatch" style="background-color: #FFFFFF;"></div>
-                                <div class="color-swatch" style="background-color: #FF0000;"></div>
-                                <div class="color-swatch" style="background-color: #FF9900;"></div>
-                                <div class="color-swatch" style="background-color: #FFFF00;"></div>
-                                <div class="color-swatch" style="background-color: #00CC00;"></div>
-                                <div class="color-swatch" style="background-color: #00CCFF;"></div>
-                                <div class="color-swatch" style="background-color: #0066FF;"></div>
-                                <div class="color-swatch" style="background-color: #9933FF;"></div>
-                                <div class="color-swatch" style="background-color: #CC0000;"></div>
-                                <div class="color-swatch" style="background-color: #996600;"></div>
-                                <div class="color-swatch" style="background-color: #009900;"></div>
-                                <div class="color-swatch" style="background-color: #006666;"></div>
-                                <div class="color-swatch" style="background-color: #003399;"></div>
-                                <div class="color-swatch" style="background-color: #660099;"></div>
-                                <div class="color-swatch" style="background-color: #FF9999;"></div>
-                                <div class="color-swatch" style="background-color: #FFCC99;"></div>
-                                <div class="color-swatch" style="background-color: #FFFF99;"></div>
-                                <div class="color-swatch" style="background-color: #99FF99;"></div>
-                                <div class="color-swatch" style="background-color: #99CCFF;"></div>
-                                <div class="color-swatch" style="background-color: #CC99FF;"></div>
-                            </div>
-                        </div>
-
-                        <span class="tb-divider"></span>
-
-                        <!-- Clear Formatting -->
-                        <button class="tb-btn text-danger" id="btn-clear" title="Clear Formatting / Limpar Formatação">✕</button>
-                    </div>
+                <div class="simulator-window glass-card" id="simulator">
+                    <p class="sim-status"><span class="lang-el" lang="pt">Carregando a demonstração…</span><span class="lang-el" lang="en">Loading the demo…</span></p>
+                    <noscript><p class="sim-status">Ative o JavaScript para usar o simulador. / Enable JavaScript to use the demo.</p></noscript>
                 </div>
             </div>
         </div>
@@ -623,6 +473,6 @@
     </svg>
 
     <!-- Script file -->
-    <script src="script.js?v=2.5.0"></script>
+    <script type="module" src="script.js?v=2.5.0-sim1"></script>
 </body>
 </html>
